@@ -8,8 +8,6 @@ Focused on Clean Architecture, SOLID principles, TDD, and CI/CD pipelines
 langs:<br>
 \> TypeScript, Python, Kotlin, Java, SQL, Shell Script.
 
-next on the list:<br>
-\> Golang, Rust.
 
 tools:<br>
 \- [React Native](https://reactnative.dev/) & [Expo](https://expo.dev/) - mobile app development<br>
