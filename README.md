@@ -1,6 +1,6 @@
 <samp>
 
-Hi, I’m Paulo Rabelo<br>
+Hi, I’m Paulo<br>
 I’m interested in Mobile & Full Stack Development, Backend Architecture, Scalable Systems<br>
 Computer Science @ UNIFOR · Fortaleza, Brazil<br>
 Focused on Clean Architecture, SOLID principles, TDD, and CI/CD pipelines
